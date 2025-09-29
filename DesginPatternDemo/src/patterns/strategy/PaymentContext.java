@@ -1,0 +1,6 @@
+package patterns.strategy;
+public class PaymentContext {
+    private PaymentStrategy strategy;
+    public void setPaymentStrategy(PaymentStrategy strategy) { this.strategy = strategy; }
+    public void payBill(int amount) { strategy.pay(amount); }
+}
